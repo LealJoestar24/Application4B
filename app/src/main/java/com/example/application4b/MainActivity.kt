@@ -119,7 +119,7 @@ fun PreviewMessageCard(){
     Application4BTheme{
         Surface{
             MessageCard(
-                msg = Message("Lexi", "Hey, take a look at Jetpack Compose, it's great!")
+                msg = Message("Hola", "Hecha un vistaso al jetpack compose")
             )
         }
     }
